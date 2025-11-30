@@ -1,0 +1,18 @@
+{
+    "name": "reversi-web",
+    "version": "1.0.0",
+    "description": "Modern Reversi board game with AI opponent",
+    "main": "dist/game.js",
+    "scripts": {
+        "build": "tsc",
+        "watch": "tsc -w",
+        "start": "npx serve ."
+    },
+    "keywords": ["reversi", "othello", "game", "typescript", "ai"],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "serve": "^14.0.0"
+    }
+}
